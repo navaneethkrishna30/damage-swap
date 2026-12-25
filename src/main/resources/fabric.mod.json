@@ -7,6 +7,11 @@
   "authors": [
     "Nav"
   ],
+  "contact": {
+    "homepage": "https://github.com/navaneethkrishna30/damage-swap",
+    "sources": "https://github.com/navaneethkrishna30/damage-swap",
+    "issues": "https://github.com/navaneethkrishna30/damage-swap/issues"
+  },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
