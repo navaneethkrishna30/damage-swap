@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "damage-swap",
+  "version": "${version}",
+  "name": "Damage Swap",
+  "description": "Take damage and swap places with someone. A challenge for playing with friends.",
+  "authors": [
+    "Nav"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.damageswap.DamageSwap"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3"
+  },
+  "icon": "assets/damage-swap/icon.png"
+}
